@@ -6,7 +6,7 @@ summary: "关于我"
 
 # 郭元哲
 
-![我的照片](../images/stickman.png)
+![我的照片](../images/photo.png)
 
 - **姓名**：郭元哲
 - **学校**：长安大学
