@@ -1,5 +1,5 @@
 baseURL = "https://iron-hat.github.io/note-of-study/"
-title = "郭元哲的博客"
+title = "盔盔的博客"
 theme = "PaperMod"
 defaultContentLanguage = "zh"
 
@@ -8,13 +8,13 @@ defaultContentLanguage = "zh"
 
 [params]
   env = "production"
-  description = "郭元哲的个人博客，记录 Linux 学习笔记"
+  description = "盔盔的个人博客，记录 Linux 学习笔记"
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
 
   [params.homeInfoParams]
-    Title = "你好，我是郭元哲 👋"
+    Title = "你好，我是盔盔 👋"
     Content = "长安大学建筑工程学院本科生。这里记录我在《Linux基础及应用》课程中的学习笔记、实验总结与踩坑记录。"
 
   [[params.socialIcons]]
