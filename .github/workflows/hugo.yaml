@@ -33,7 +33,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Download PaperMod theme (v7.0)
-        run: git clone --depth=1 -b v7.0 https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
+        run: git clone --depth=1 https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
